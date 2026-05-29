@@ -48,6 +48,6 @@ int main()
     printf("\nTop Student:\n");
     printf("Name: %s\n", s[highest].name);
     printf("Marks: %.2f\n", s[highest].marks);
-
+    printf("THE END")
     return 0;
 }
