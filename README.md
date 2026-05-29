@@ -3,6 +3,6 @@
 A simple C program to store and display student records.
 
 Features:
-- Add students
-- Display students
-- Find top student
+- Add students.
+- Display students.
+- Find top student.
